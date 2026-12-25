@@ -40,7 +40,12 @@ class ChinhSuaCongViecActivity : AppCompatActivity() {
             }
 
             val congViecMoi = congViecHienTai?.copy(tenCongViec = tenMoi, moTa = moTaMoi)
-                ?: CongViec(tenMoi, moTaMoi, false)
+                ?: CongViec(
+                    maCongViec = "CV01",
+                    tenCongViec = tenMoi,
+                    moTa = moTaMoi,
+                    trangThai = false
+                )
 
             val ketQuaIntent = Intent().apply {
                 putExtra("KEY_CONG_VIEC_SUA", congViecMoi)
@@ -50,3 +55,4 @@ class ChinhSuaCongViecActivity : AppCompatActivity() {
         }
     }
 }
+//tesst
